@@ -1,0 +1,189 @@
+/* CSS variables */
+:root {
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+
+  --brown-800: hsl(14, 45%, 36%);
+
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+}
+
+/* CSS reset & global style*/
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  display: block;
+  font-size: 16px; /* Base font size */
+  background-color: var(--stone-100);
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--stone-600);
+  line-height: normal;
+}
+/* Global typography */
+h1 {
+  font-size: 2.5em;
+  color: var(--stone-900);
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 35px;
+  line-height: 100%;
+}
+h2 {
+  font-size: 1.875em;
+  color: var(--brown-800);
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 35px;
+  line-height: 100%;
+}
+h3 {
+  font-size: 1.35em;
+  color: var(--rose-800);
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 25px;
+  line-height: 100%;
+}
+p {
+  font-size: 1em;
+}
+strong {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: var(--stone-900);
+}
+/* Global lists */
+ul,
+ol {
+  padding: 0 20px;
+}
+ul li,
+ol li {
+  padding-bottom: 20px;
+  padding-left: 10px;
+}
+ul li:last-child,
+ol li:last-child {
+  padding-bottom: 0;
+}
+ul li::marker,
+ol li::marker {
+  color: var(--brown-800);
+  font-weight: 600;
+  font-size: 1.1em;
+}
+/* Global images & sections */
+img {
+  display: block;
+  max-width: 100%;
+  min-width: 100%;
+  height: auto;
+}
+header,
+section,
+footer {
+  display: block;
+  margin-bottom: 30px;
+}
+#main section:last-child {
+  margin-bottom: 0px;
+}
+/* Horizontal Rule */
+hr {
+  border: none;
+  border-top: 1px solid var(--stone-150);
+  margin: 0 0 40px 0;
+}
+/* Global table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+table td {
+  border-bottom: 1px solid var(--stone-150);
+  padding: 15px 20px;
+}
+table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Main */
+#main {
+  width: 100%;
+  max-width: 740px;
+  margin: 120px auto;
+  padding: 40px;
+  background-color: var(--white);
+  border-radius: 30px;
+}
+
+/* Header */
+#header {
+  margin-bottom: 30px;
+}
+
+#header img {
+  margin-bottom: 40px;
+  border-radius: 15px;
+}
+
+/* preparationtime */
+#preparation-time {
+  padding: 30px 25px;
+  margin-bottom: 40px;
+  background-color: var(--rose-50);
+  border-radius: 15px;
+}
+
+/* Ingredients & Instructions */
+#instructions ol li {
+  line-height: 25px;
+}
+
+/* Footer */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  #main {
+    margin: 0;
+    border-radius: 0;
+    max-width: 100%;
+    padding-top: 0;
+  }
+  #header figure {
+    margin-right: -40px;
+    margin-left: -40px;
+  }
+  #header img {
+    border-radius: 0;
+  }
+  footer {
+    margin-top: 30px;
+  }
+}
